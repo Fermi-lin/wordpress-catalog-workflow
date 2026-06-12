@@ -1,0 +1,15 @@
+{
+  "brand": "Example Brand",
+  "wordpress_base_url": "https://example.com",
+  "currency": "USD",
+  "default_language": "en-US",
+  "image_policy": {
+    "required_roles": ["white_bg", "lifestyle", "detail"],
+    "preferred_format": "webp",
+    "max_gallery_images": 8
+  },
+  "seo_policy": {
+    "title_suffix": "Product Catalog | Example Brand",
+    "meta_description_max_chars": 155
+  }
+}

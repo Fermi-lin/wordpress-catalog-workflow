@@ -1,0 +1,36 @@
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# macOS / editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Generated product assets and review output
+drafts/
+webp/
+review/*
+!review/.gitkeep
+*.log
+
+# Local catalog configuration and manifests
+config/*.local.json
+data/*.local.json
+
+# Legacy production-only scripts with local paths, private URLs, or client data.
+# Keep them in the working folder for local operations, but do not publish them.
+tools/audit_images.py
+tools/build_*_batch.py
+tools/inventory.py
+tools/optimize_published_seo.py
+tools/read_keywords.py
+tools/wp_api_check.py

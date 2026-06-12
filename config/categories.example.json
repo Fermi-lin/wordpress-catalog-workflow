@@ -1,0 +1,14 @@
+{
+  "collection-a": {
+    "woocommerce_category": "Collection A",
+    "sku_prefix": "SKU-A",
+    "required_image_roles": ["white_bg", "lifestyle", "detail"],
+    "attributes": ["Material", "Color", "Configuration", "Dimensions"]
+  },
+  "collection-b": {
+    "woocommerce_category": "Collection B",
+    "sku_prefix": "SKU-B",
+    "required_image_roles": ["white_bg", "lifestyle", "detail"],
+    "attributes": ["Material", "Color", "Size", "Dimensions"]
+  }
+}

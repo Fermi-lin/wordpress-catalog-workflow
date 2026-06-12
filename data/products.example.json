@@ -1,0 +1,18 @@
+[
+  {
+    "sku": "SKU-A1001",
+    "category": "collection-a",
+    "name": "Sample Product Alpha",
+    "focus_keyword": "sample product alpha",
+    "source_dir": "examples/images/SKU-A1001",
+    "status": "draft"
+  },
+  {
+    "sku": "SKU-B1002",
+    "category": "collection-b",
+    "name": "Sample Product Beta",
+    "focus_keyword": "sample product beta",
+    "source_dir": "examples/images/SKU-B1002",
+    "status": "draft"
+  }
+]

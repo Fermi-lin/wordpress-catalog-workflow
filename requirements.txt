@@ -1,0 +1,3 @@
+# The public demo tools use only Python's standard library.
+# Optional local production helpers may use external CLIs such as ImageMagick and cwebp.
+
